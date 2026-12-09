@@ -1,5 +1,5 @@
-![Email Changelog](https://github.com/user-attachments/assets/8687ac03-9b36-4a5c-bfcc-00328fef4492#gh-light-mode-only)
-![Email Changelog](https://github.com/user-attachments/assets/0fa53209-4eb0-4239-93e8-ddd3e97c0d96#gh-dark-mode-only)
+![Email Changelog](https://github.com/user-attachments/assets/3d98b18d-717b-4282-927e-acfc50c48082#gh-light-mode-only)
+![Email Changelog](https://github.com/user-attachments/assets/450389a0-14f6-462f-85c3-ecfc3845af2f#gh-dark-mode-only)
 
 # Email-Changelog
 I designed a responsive changelog email template using Maizzle, Tailwind CSS and Vue.
